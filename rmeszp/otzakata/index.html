@@ -10,11 +10,40 @@
   <link rel="canonical" href="https://mcpir.github.io/web/rmeszp/otzakata/">
   <title>Как влюбить в себя девушку | Сергей Богданов</title>
   <link rel="stylesheet" href="../../manharizma/webinar.css">
+  <style>
+    /* Replay-specific header; other landing pages keep their existing layout. */
+    .main { padding-top: clamp(32px, 4vw, 56px); }
+    .trainer {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 8px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      line-height: 1.35;
+    }
+    .trainer .trainer-name { color: var(--text); font-weight: 650; }
+    .trainer .trainer-separator { color: var(--tint); font-weight: 500; }
+    h1 {
+      max-width: 100%;
+      font-size: clamp(32px, 5vw, 58px);
+      line-height: 1.06;
+      text-wrap: normal;
+    }
+    h1 .title-phrase { display: inline-block; white-space: nowrap; }
+    .subtitle { margin: 15px 0 25px; }
+    @media (max-width: 720px) {
+      .main { padding-top: 24px; }
+      .trainer { padding: 7px 10px; font-size: 11px; gap: 4px 6px; margin-bottom: 14px; }
+      h1 { font-size: clamp(27px, 7.5vw, 44px); }
+      .subtitle { margin: 13px 0 20px; font-size: 16px; }
+    }
+  </style>
 </head>
 <body class="theme-catch">
   <main class="main page-shell">
-    <p class="eyebrow trainer">Ведущий тренер РМЭС<br><span>Сергей Богданов</span></p>
-    <h1>Как влюбить в себя девушку</h1>
+    <p class="eyebrow trainer">Ведущий тренер РМЭС <span class="trainer-separator" aria-hidden="true">·</span> <span class="trainer-name">Сергей Богданов</span></p>
+    <h1><span class="title-phrase">Как влюбить</span> <span class="title-phrase">в себя девушку</span></h1>
 
     <p class="subtitle">От знакомства до близости: первое впечатление, общение и свидания.</p>
 
@@ -32,7 +61,7 @@
     </section>
 
     <nav class="actions" aria-label="Дополнительная информация и контакты">
-      <a class="button button-primary" href="https://rmes-online.ru/sales/2027/" target="_blank" rel="noopener noreferrer">
+      <a class="button button-primary" href="https://rmes-online.ru/training/newbase-online/" target="_blank" rel="noopener noreferrer">
         Узнать подробности
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
