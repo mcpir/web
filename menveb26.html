@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<script>
+  if(new URLSearchParams(location.search).get('utm_content')==='hero_b'){
+    document.documentElement.classList.add('hero-b');
+  }
+</script>
   <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -116,12 +121,41 @@ h1{font-size:6.62vw;margin:16px 0}
 .form-card .btn{font-size:14px}
 .foot-top{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}.foot-contact{gap:14px;flex-wrap:wrap}.foot-bottom{margin-top:22px}
 }
+
+.hero-b .cover,.winter{display:none}
+.hero-b .winter{display:block;background:#10202f url('https://static.tildacdn.com/tila3662-6631-4464-b338-393861613731/___.jpg') center/cover no-repeat}
+.winter-inner{position:relative;width:min(100%,1180px);margin:auto;overflow:hidden;text-align:center;padding:clamp(34px,4vw,60px) 0}
+.winter-copy{width:50%;margin-left:3%}
+.winter h1{margin:0 auto 6%;width:94%}
+.winter h1 img{width:100%;aspect-ratio:1565/640}
+.winter-sign{position:relative;container-type:inline-size;aspect-ratio:1754/544;background:url('https://static.tildacdn.com/tila3033-3832-4433-b866-663435623736/___.png') center/100% 100% no-repeat}
+.winter-sign span{position:absolute;inset:30% 16% 52%;background:#faf9f7;color:#15232c;display:grid;place-items:center;font:600 3.55cqw/1 Arial,sans-serif;white-space:nowrap}
+.winter-pair{position:absolute;bottom:-16%;height:114%;right:5%;width:42%;background:url('https://static.tildacdn.com/tila3539-6465-4737-b737-313032333037/____-2.png') center top/contain no-repeat}
+.winter a{display:block;width:83%;margin:4% auto 0;border-radius:15px;background:#30795d url('https://static.tildacdn.com/tild6334-6462-4538-b835-306262633361/_.png') center/100% 100% no-repeat;aspect-ratio:887/129}
+.winter a:hover{filter:brightness(1.12)}
+.winter small{display:block;margin-top:9px;font-size:14px}
+@media(max-width:700px){
+.hero-b .winter{background:#10202f}
+.winter-inner{max-width:480px;padding:7% 0 20px}
+.winter-copy{width:100%;margin:0}
+.winter h1{width:92%;margin-bottom:5%}
+.winter-sign{z-index:1}
+.winter-pair{position:relative;inset:auto;height:min(102vw,490px);width:100%;margin:-5% 0 0;background:url('https://static.tildacdn.com/tila3539-6465-4737-b737-313032333037/____-2.png') center min(4vw,19px)/59% auto no-repeat,linear-gradient(#10202f,transparent 20%,transparent 80%,#10202f),url('https://static.tildacdn.com/tila3662-6631-4464-b338-393861613731/___.jpg') 89% center/cover}
+.winter a{width:93%;margin:0 auto}
+}
 </style></head><body><main>
 <section class="cover"><div class="wrap"><div class="intro">
 <div class="tag">Бесплатный вебинар</div>
 <h1>Как найти<br>и&nbsp;заинтересовать<br>лучших девушек<br>в 2027 году</h1>
 <div class="gift"><img alt="" src="https://static.tildacdn.com/tild3039-3663-4132-b936-356662316430/5a1d5a525e3d81071155.png">Каждый участник получит подарок</div>
 <div class="action"><a class="btn" href="#registration">Записаться бесплатно</a><small>Доступ сразу после регистрации</small></div></div></div></section>
+<section class="winter"><div class="winter-inner"><div class="winter-copy">
+<h1><img loading="lazy" src="https://static.tildacdn.com/tila6330-6565-4363-b339-646234396534/_____.png" alt="Как найти и заинтересовать лучших девушек в 2027 году"></h1>
+<div class="winter-sign" role="img" aria-label="Бесплатный вебинар. Доступ сразу после регистрации"><span>Доступ сразу после регистрации</span></div>
+<div class="winter-pair" aria-hidden="true"></div>
+<a href="#registration" aria-label="Записаться бесплатно"></a>
+<small>Доступ сразу после регистрации</small>
+</div></div></section>
 <section class="program"><div class="wrap split"><div class="pad"><h2>Ты узнаешь</h2><div class="topics">
 <div><img loading="lazy" alt="" src="https://static.tildacdn.com/tild6537-3130-4534-a362-636365356365/icons8-portrait-mode.png">Как легко знакомиться с лучшими девушками</div>
 <div><img loading="lazy" alt="" src="https://static.tildacdn.com/tild3139-6230-4661-a432-656463373731/icons8-sex-offender-.png">Чего хотят классные  девушки на самом деле</div>
